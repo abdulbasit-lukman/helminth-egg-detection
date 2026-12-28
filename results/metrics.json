@@ -1,0 +1,206 @@
+{
+  "dataset": "Chula-ParasiteEgg-11-derived HF parquet mirror (EricChan1122/parasite_dataset_classification)",
+  "split": "provided train/validation/test (6600/2200/2200), exact-duplicate hash overlap checked",
+  "hash_overlap": {
+    "train_test": 0,
+    "train_validation": 0,
+    "validation_test": 0
+  },
+  "image_size": 64,
+  "epochs": 14,
+  "batch_size": 64,
+  "seed": 42,
+  "train_images_used": 3300,
+  "parameters": 137027,
+  "train_seconds": 1745.6,
+  "validation": {
+    "accuracy": 0.9040909090909091,
+    "macro_f1": 0.9029079537007895
+  },
+  "test": {
+    "accuracy": 0.905,
+    "macro_f1": 0.9040725233584912,
+    "weighted_f1": 0.9040725233584913,
+    "per_class": {
+      "Ascaris lumbricoides": {
+        "precision": 0.8875,
+        "recall": 0.71,
+        "f1-score": 0.7888888888888889,
+        "support": 200.0
+      },
+      "Capillaria philippinensis": {
+        "precision": 0.8851674641148325,
+        "recall": 0.925,
+        "f1-score": 0.9046454767726161,
+        "support": 200.0
+      },
+      "Hymenolepis diminuta": {
+        "precision": 0.9509803921568627,
+        "recall": 0.97,
+        "f1-score": 0.9603960396039604,
+        "support": 200.0
+      },
+      "Enterobius vermicularis": {
+        "precision": 0.919431279620853,
+        "recall": 0.97,
+        "f1-score": 0.9440389294403893,
+        "support": 200.0
+      },
+      "Fasciolopsis buski": {
+        "precision": 0.8709677419354839,
+        "recall": 0.81,
+        "f1-score": 0.8393782383419689,
+        "support": 200.0
+      },
+      "Hookworm": {
+        "precision": 0.9597989949748744,
+        "recall": 0.955,
+        "f1-score": 0.9573934837092731,
+        "support": 200.0
+      },
+      "Hymenolepis nana": {
+        "precision": 0.9158415841584159,
+        "recall": 0.925,
+        "f1-score": 0.9203980099502488,
+        "support": 200.0
+      },
+      "Opisthorchis viverrini": {
+        "precision": 0.8651162790697674,
+        "recall": 0.93,
+        "f1-score": 0.8963855421686747,
+        "support": 200.0
+      },
+      "Paragonimus spp.": {
+        "precision": 0.7922077922077922,
+        "recall": 0.915,
+        "f1-score": 0.8491879350348028,
+        "support": 200.0
+      },
+      "Taenia spp.": {
+        "precision": 0.9698492462311558,
+        "recall": 0.965,
+        "f1-score": 0.9674185463659147,
+        "support": 200.0
+      },
+      "Trichuris trichiura": {
+        "precision": 0.9565217391304348,
+        "recall": 0.88,
+        "f1-score": 0.9166666666666666,
+        "support": 200.0
+      },
+      "accuracy": 0.905,
+      "macro avg": {
+        "precision": 0.906671137600043,
+        "recall": 0.905,
+        "f1-score": 0.9040725233584912,
+        "support": 2200.0
+      },
+      "weighted avg": {
+        "precision": 0.906671137600043,
+        "recall": 0.905,
+        "f1-score": 0.9040725233584913,
+        "support": 2200.0
+      }
+    }
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 2.1002363126928154,
+      "val_loss": 2.0442764542319556,
+      "val_accuracy": 0.2636363636363636,
+      "val_macro_f1": 0.2341528897442908
+    },
+    {
+      "epoch": 2,
+      "train_loss": 1.6280828082922734,
+      "val_loss": 1.39343355699019,
+      "val_accuracy": 0.5181818181818182,
+      "val_macro_f1": 0.5138458266710342
+    },
+    {
+      "epoch": 3,
+      "train_loss": 1.3479537258726177,
+      "val_loss": 1.205248889056119,
+      "val_accuracy": 0.6086363636363636,
+      "val_macro_f1": 0.5918101813330533
+    },
+    {
+      "epoch": 4,
+      "train_loss": 1.1805109039942423,
+      "val_loss": 0.9316723095286976,
+      "val_accuracy": 0.7009090909090909,
+      "val_macro_f1": 0.7011766385553727
+    },
+    {
+      "epoch": 5,
+      "train_loss": 1.038364695924701,
+      "val_loss": 0.9439453463120894,
+      "val_accuracy": 0.685,
+      "val_macro_f1": 0.6579747148010923
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.9613255583156239,
+      "val_loss": 0.7446201008016413,
+      "val_accuracy": 0.7877272727272727,
+      "val_macro_f1": 0.7883452007859515
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.8867445812803326,
+      "val_loss": 0.8874948085438121,
+      "val_accuracy": 0.7054545454545454,
+      "val_macro_f1": 0.7090220077255668
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.861123195994984,
+      "val_loss": 0.5700112663615834,
+      "val_accuracy": 0.8322727272727273,
+      "val_macro_f1": 0.8280631194868753
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.7862657723282322,
+      "val_loss": 0.5106238839843057,
+      "val_accuracy": 0.8636363636363636,
+      "val_macro_f1": 0.8617180833726207
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.7654707899238125,
+      "val_loss": 0.48239932840520683,
+      "val_accuracy": 0.8763636363636363,
+      "val_macro_f1": 0.8777174551656066
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.7348596442106998,
+      "val_loss": 0.4744352986595847,
+      "val_accuracy": 0.8754545454545455,
+      "val_macro_f1": 0.8745609082815502
+    },
+    {
+      "epoch": 12,
+      "train_loss": 0.7107221771731521,
+      "val_loss": 0.426367697282271,
+      "val_accuracy": 0.8972727272727272,
+      "val_macro_f1": 0.8970005932095028
+    },
+    {
+      "epoch": 13,
+      "train_loss": 0.6841125144380512,
+      "val_loss": 0.4159590816497803,
+      "val_accuracy": 0.9040909090909091,
+      "val_macro_f1": 0.9029079537007895
+    },
+    {
+      "epoch": 14,
+      "train_loss": 0.6936093511003436,
+      "val_loss": 0.4159086773612283,
+      "val_accuracy": 0.9031818181818182,
+      "val_macro_f1": 0.9021960231019265
+    }
+  ]
+}
