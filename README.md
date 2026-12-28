@@ -105,10 +105,10 @@ python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 Downloads data to `data/` (gitignored), writes `results/metrics.json` and SVG
 figures. Omit `--train-per-class` to train on all 6,600 training images.
 
-## What I learned
+## Key takeaways
 Egg species are separable by a very small CNN, but the errors are not uniform:
 *Ascaris* is systematically missed while hookworm/*Taenia* are near-ceiling —
 per-class reporting matters more than headline accuracy. Dataset access and
 licensing, not modelling, were the binding constraints, and split hygiene
 (slide-level, duplicate checks) is where credibility is won or lost.
-See `NOTES.md` for plain-language defence notes.
+See `NOTES.md` for design notes.

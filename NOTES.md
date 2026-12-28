@@ -1,6 +1,4 @@
-# Defence notes — helminth egg classification
-
-Plain-language explanations so Abdul can defend this project if asked.
+# Design notes
 
 ## Why this project?
 Soil-transmitted helminths and schistosomiasis are diagnosed by finding and
